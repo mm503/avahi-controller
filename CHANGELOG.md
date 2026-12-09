@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.8](https://github.com/mm503/avahi-controller/compare/v1.0.7...v1.0.8) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update kubernetes monorepo to v0.37.4 ([00ad5cb](https://github.com/mm503/avahi-controller/commit/00ad5cb76bd65258e0a2959f0cd75c411fe8e22a))
+
 ## [1.0.7](https://github.com/mm503/avahi-controller/compare/v1.0.6...v1.0.7) (2026-12-09)
 
 
