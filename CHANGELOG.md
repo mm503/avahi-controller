@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.7](https://github.com/mm503/avahi-controller/compare/v1.0.6...v1.0.7) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update go toolchain directive to v1.27.5 ([59d8825](https://github.com/mm503/avahi-controller/commit/59d88253eaaf887a7dabe9910002a4084cbb8397))
+* **deps:** update googleapis/release-please-action digest to 21a2b05 ([3a50c34](https://github.com/mm503/avahi-controller/commit/3a50c340877334d858e6ddb39da043a2a617a418))
+* **deps:** update kubernetes monorepo to v0.37.3 ([12e5447](https://github.com/mm503/avahi-controller/commit/12e54478c3d911256b8b923f8fa434fac10394f9))
+
 ## [1.0.6](https://github.com/mm503/avahi-controller/compare/v1.0.5...v1.0.6) (2026-11-25)
 
 
