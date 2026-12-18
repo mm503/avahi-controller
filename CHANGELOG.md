@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.9](https://github.com/mm503/avahi-controller/compare/v1.0.8...v1.0.9) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update googleapis/release-please-action digest to 551209b ([350c9e2](https://github.com/mm503/avahi-controller/commit/350c9e274d23fdcfde04bbe2f6259add6bed0b80))
+* **deps:** update googleapis/release-please-action digest to 668c1de ([3e7eaba](https://github.com/mm503/avahi-controller/commit/3e7eaba3cb16c0392f7de8b41afe3a7b9a7d2dd1))
+* **deps:** update kubernetes monorepo to v0.38.0 ([75db74b](https://github.com/mm503/avahi-controller/commit/75db74b1042db402923cf8e56393fe055e657627))
+
 ## [1.0.8](https://github.com/mm503/avahi-controller/compare/v1.0.7...v1.0.8) (2026-12-09)
 
 
